@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-style: sans-serif;
+    color: white;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: linear-gradient(to right, #52503f, #1d2671);
+}
+
+.container{
+    position: relative;
+}
+
+.innercircle{
+    height: 220px;
+    width: 220px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.1); 
+    border: 5px solid rgba(186, 138, 138, 0.25);
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.clock{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.1); 
+    border: 5px solid rgba(186, 138, 138, 0.25);
+    box-shadow: 0px 0px 2px rgba(0, 0, 0, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.clock span{
+    position: absolute;
+    transform: rotate(calc(30deg * var(--i)));
+    inset: 12px;
+    text-align: center;
+}
+
+.clock span b{
+    transform: rotate(calc(-30deg * var(--i)));
+    display: inline-block;
+    font-size: 20px;
+}
+
+.clock::before{
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border: 50px;
+    background-color: whitesmoke;
+    z-index: 2;
+}
+
+.hand{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end ;
+}
+
+.hand i{
+    position: absolute;
+    background-color:var(--clr);
+    width: var(--w);
+    height: var(--h);
+    border-radius: 8px;
+}
